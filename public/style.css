@@ -1,0 +1,1588 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Ubuntu", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+  box-sizing: border-box;
+
+}
+
+body {
+  background-color: #000000;
+
+    overflow-x: hidden;
+}
+
+
+#nav_logo {
+  width: 9rem;
+  max-width: 100%;
+  height: auto;
+}
+
+@media (max-width: 480px) {
+  #nav_logo {
+    width: 7rem;
+  }
+}
+.navbar .container {
+  flex-wrap: nowrap;
+  min-width: 0; /* allows flex children to shrink instead of overflowing */
+}
+
+/* Reset basic margins */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Hero Container */
+.hero-section {
+  position: relative;
+  width: 100%;
+  /* Uses dynamic viewport height for mobile browser URL bar compatibility */
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background-color: #000000;
+  /* Fallback background */
+}
+
+.hero-section {
+  line-height: 0;
+}
+
+/* Background Video */
+.hero-video {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  /* Ensures video fills screen without distorting aspect ratio */
+  transform: translate(-50%, -50%);
+  z-index: 1;
+}
+
+/* Grey/Dark Overlay Layer */
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(30, 30, 30, 0.65);
+  /* Grey tint with 65% opacity */
+  z-index: 2;
+}
+
+
+
+/* Hero Text Content */
+.hero-content {
+  position: relative;
+  z-index: 3;
+  /* Placed above overlay */
+  text-align: center;
+  color: #FFFFFF;
+  padding: 0 20px;
+  max-width: 800px;
+  line-height: 1.5;
+}
+
+.hero-content h1 {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  /* Responsive typography */
+  margin-bottom: 15px;
+  font-weight: 700;
+}
+
+.hero-content p {
+  font-size: clamp(1rem, 2vw, 1.25rem);
+  margin-bottom: 25px;
+  color: #E0E0E0;
+}
+
+/* Call To Action Button */
+.hero-btn {
+  display: inline-block;
+  padding: 12px 28px;
+  background-color: #F26522;
+  /* Brand Orange */
+  color: #FFFFFF;
+  text-decoration: none;
+  font-weight: 600;
+  border-radius: 5px;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.hero-btn:hover {
+  background-color: #d85416;
+  transform: translateY(-2px);
+}
+
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  /* Keeps navbar above hero video and all page elements */
+  width: 100%;
+  background-color: #000000;
+
+  /* Include your bottom glowing effect / border here */
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+  animation: navbarGlow 3s infinite alternate ease-in-out;
+}
+
+@keyframes navbarGlow {
+  0% {
+    box-shadow: 0 4px 12px rgba(255, 255, 255, 0.05);
+  }
+
+  100% {
+    /* Soft whitish ambient flare down into the hero section */
+    box-shadow: 0 6px 20px rgba(255, 255, 255, 0.25);
+  }
+}
+
+.service-header {
+  color: #ffffff;
+}
+
+.service-desc {
+  color: #F26522;
+}
+
+
+.text-part {
+  width: 60%;
+  padding: 10% 20% 10% 10%;
+
+}
+
+.main-img {
+  margin: 2rem 2rem 2rem 2rem;
+}
+
+*/
+
+/* About Us Section Styling */
+#aboutus {
+  overflow: hidden;
+}
+
+/* Image Wrapper and Responsiveness */
+#aboutus .main-img {
+  position: relative;
+  max-width: 300px;
+  /* Kept compact so it stays balanced next to text */
+  margin: 0 auto;
+}
+
+#aboutus .main-img img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  border: 2px solid #F26522;
+  /* Matches theme color */
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+#aboutus .main-img img:hover {
+  transform: translateY(-5px);
+}
+
+/* Typography Details */
+.about-heading {
+  font-weight: 800;
+  color: #ffffff;
+}
+
+.owner-name {
+  color: #F26522;
+}
+
+/* Contact Button Fix */
+.btn.contact-btn {
+  background-color: #F26522 !important;
+  color: #ffffff !important;
+  border: none !important;
+  padding: 10px 24px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  display: inline-block;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(242, 101, 34, 0.35);
+}
+
+.btn.contact-btn:hover {
+  background-color: #d95316 !important;
+  color: #ffffff !important;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(242, 101, 34, 0.55);
+}
+
+/* Mobile Adjustments */
+@media (max-width: 767.98px) {
+  #aboutus .main-img {
+    max-width: 220px;
+    /* Fits mobile screens seamlessly without overflowing */
+  }
+}
+
+/* ==========================================
+   REVIEW TEASER & CARD STYLES
+   ========================================== */
+
+/* Orange Teaser Card Background */
+.review-teaser-card {
+  background-color: #F26522 !important;
+  box-shadow: 0 12px 30px rgba(242, 101, 34, 0.3);
+  position: relative;
+  overflow: hidden;
+}
+
+/* Black Action Button Styling */
+.teaser-btn {
+  background-color: #171711 !important;
+  color: #ffffff !important;
+  padding: 12px 28px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.25);
+  border: none !important;
+}
+
+/* Button Hover State */
+.teaser-btn:hover {
+  background-color: #1a1a1a !important;
+  color: #ffffff !important;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+}
+
+/* Review Card UI (for reviews.html) */
+.review-card {
+  background: #181b24;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  transition: all 0.3s ease;
+}
+
+.review-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(242, 101, 34, 0.5);
+  box-shadow: 0 10px 25px rgba(242, 101, 34, 0.15);
+}
+
+.stars {
+  color: #f26522;
+  font-size: 1.1rem;
+  letter-spacing: 2px;
+}
+
+.review-text {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #cbd5e1;
+}
+
+.client-avatar {
+  width: 42px;
+  height: 42px;
+  background: linear-gradient(135deg, #f26522, #ff8c52);
+  color: #ffffff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 0.85rem;
+}
+
+
+/* ==========================================
+   SHARED BASE MARQUEE RIBBON STYLES
+   ========================================== */
+.marquee-ribbon {
+  width: 100%;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  white-space: nowrap;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.25);
+  position: relative;
+  z-index: 5;
+}
+
+/* Base Track Styling */
+.marquee-ribbon .marquee-content {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  min-width: 100%;
+}
+
+
+/* ==========================================
+   1. ORANGE "ORDER NOW" RIBBON
+   ========================================== */
+.marquee-ribbon.orange-ribbon {
+  background-color: #F26522;
+  color: #ffffff;
+  padding: 14px 0;
+}
+
+.orange-ribbon .marquee-content {
+  animation: moveRight 18s linear infinite;
+}
+
+.orange-ribbon span {
+  font-size: 1rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  display: inline-flex;
+  align-items: center;
+  padding: 0 20px;
+}
+
+.orange-ribbon .diamond {
+  font-style: normal;
+  font-size: 0.75rem;
+  margin-left: 30px;
+  color: #0f1117;
+}
+
+
+/* ==========================================
+   2. WHITE PARTNER LOGOS RIBBON (FULL WIDTH & CUSTOM HEIGHT)
+   ========================================== */
+.marquee-ribbon.partners-ribbon {
+  background-color: #ffffff;
+  color: #000000;
+  padding: 1.5rem 0;
+  /* Adjust top/bottom padding to fine-tune ribbon height */
+}
+
+.partners-ribbon .marquee-content {
+  animation: moveLeft 22s linear infinite;
+}
+
+.partners-ribbon .partner-logo {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 35px;
+}
+
+.partners-ribbon .partner-logo img {
+  height: 5rem;
+  /* Proportional logo height */
+  width: auto;
+  max-width: 150px;
+  object-fit: contain;
+  transition: all 0.3s ease;
+}
+
+.partners-ribbon .partner-logo img:hover {
+
+  transform: scale(1.08);
+}
+
+.partners-ribbon .diamond {
+  font-style: normal;
+  font-size: 0.75rem;
+  color: #F26522;
+  margin: 0 10px;
+}
+
+
+/* ==========================================
+   ANIMATION KEYFRAMES
+   ========================================== */
+@keyframes moveRight {
+  0% {
+    transform: translateX(-100%);
+  }
+
+  100% {
+    transform: translateX(0%);
+  }
+}
+
+@keyframes moveLeft {
+  0% {
+    transform: translateX(0%);
+  }
+
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+.partners-ribbon .partner-logo {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 30px;
+  /* Reduced to 30px for 7 items */
+}
+
+.partners-ribbon .partner-label {
+  font-size: 1rem;
+  font-weight: 800;
+  color: #000000;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  padding: 0 20px;
+  display: inline-flex;
+  align-items: center;
+}
+
+/* Carousel frame: fixed size, rounded corners, image fills it uniformly */
+.carousel-item {
+  position: relative;
+  /* anchor for the absolute text overlay */
+  border-radius: 20px;
+  overflow: hidden;
+  /* clips image + text to the rounded corners */
+}
+
+.carousel-img {
+  width: 100% !important;
+  height: 22rem !important;
+  /* pick one height for ALL slides so vertical & horizontal match */
+  object-fit: cover;
+  /* fills the frame, crops overflow instead of letterboxing */
+  object-position: center;
+  /* adjust per-image later if a crop looks off */
+  border-radius: 20px;
+  display: block;
+}
+
+/* Text overlay on top of the image, bottom-anchored */
+.carousel-text {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 1.5rem 1.25rem 1.25rem;
+  text-align: left;
+  color: #fff;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.85) 0%, rgba(0, 0, 0, 0.55) 45%, rgba(0, 0, 0, 0) 100%);
+  border-radius: 0 0 20px 20px;
+}
+
+.carousel-text h5 {
+  font-weight: 700;
+  margin-bottom: 0.35rem;
+}
+
+.carousel-text p {
+  margin-bottom: 0;
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+/* Custom Gift Section Styling */
+.custom-gift-section {
+  background-color: #0d0d0d;
+  position: relative;
+  overflow: hidden;
+}
+
+.custom-gift-section::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 20%;
+  width: 500px;
+  height: 500px;
+  background: radial-gradient(circle, rgba(255, 153, 0, 0.08) 0%, transparent 70%);
+  transform: translateY(-50%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.custom-gift-section .container {
+  position: relative;
+  z-index: 1;
+  margin: 6rem auto 4rem auto;
+}
+
+/* Video Frame Styling */
+.video-frame-wrap {
+  width: 100%;
+  max-width: 100%;
+}
+
+.video-ratio {
+  width: 100%;
+  aspect-ratio: 9 / 16;  /* Tall portrait format */
+  border: 2px solid #ff9900;
+  background-color: #1a1a1a;
+  box-shadow: 0 0 25px rgba(255, 153, 0, 0.25);
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+  animation: pulseGlow 3s ease-in-out infinite;
+}
+
+.video-ratio:hover {
+  transform: translateY(-6px) scale(1.02);
+  box-shadow: 0 0 45px rgba(255, 153, 0, 0.5);
+}
+
+.video-ratio video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+@keyframes pulseGlow {
+  0%, 100% {
+    box-shadow: 0 0 25px rgba(255, 153, 0, 0.25);
+  }
+  50% {
+    box-shadow: 0 0 38px rgba(255, 153, 0, 0.4);
+  }
+}
+
+/* Typography */
+.custom-gift-section .badge {
+  letter-spacing: 1.5px;
+  padding: 0.5em 0.9em;
+  font-size: 0.75rem;
+}
+
+.custom-gift-section h2 {
+  letter-spacing: -0.5px;
+}
+
+.custom-gift-section ul li {
+  color: #cccccc;
+  font-size: 1rem;
+}
+
+.custom-gift-section ul li strong {
+  color: #ffffff;
+}
+
+/* Icons */
+.feature-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  min-width: 42px;
+  border-radius: 12px;
+  background: rgba(255, 153, 0, 0.12);
+  margin-right: 1rem;
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.feature-icon i {
+  color: #ff9900;
+  font-size: 1.15rem;
+}
+
+.custom-gift-section ul li:hover .feature-icon {
+  background: rgba(255, 153, 0, 0.22);
+  transform: scale(1.08);
+}
+
+/* Button */
+.custom-gift-section .btn-warning {
+  background-color: #f26522;
+  border: none;
+  color: #000000;
+  transition: all 0.3s ease;
+}
+
+.custom-gift-section .btn-warning:hover {
+  background-color: #f26522;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(255, 153, 0, 0.3);
+}
+
+/* ===== Contact Section ===== */
+.contact-section {
+  position: relative;
+  overflow: hidden;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+}
+
+/* Background image layer (swap the url in the HTML) */
+.contact-bg {
+  position: absolute;
+  background-image: url(./images/contact-bg.jpeg);
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  filter: grayscale(60%);
+  z-index: 0;
+}
+
+/* Dark overlay so text/card stay readable over any photo */
+.contact-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(10, 10, 10, 0.55);
+  z-index: 1;
+}
+
+.contact-section .container {
+  z-index: 2;
+}
+
+/* Heading */
+.contact-heading {
+  color: #e9e9e9;
+  letter-spacing: 1px;
+}
+
+.heading-underline {
+  display: inline-block;
+  width: 60px;
+  height: 3px;
+  background: #F26522;
+  /* swap to your brand orange if different */
+  margin-top: 0.75rem;
+}
+
+
+
+/* Map sits above the envelope icon, inside the card */
+.contact-map-wrap {
+  width: 100%;
+  height: 220px;
+  border-radius: 16px;
+  overflow: hidden;
+  margin-bottom: -50px;
+  /* lets the envelope icon overlap the bottom edge of the map */
+  border: 2px solid rgba(242, 101, 34, 0.5);
+  position: relative;
+  z-index: 1;
+}
+
+.contact-map {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  filter: grayscale(20%) contrast(1.05);
+}
+
+/* Envelope icon circle, overlapping the map */
+.contact-icon-wrap {
+  position: relative;
+  z-index: 2;
+  margin-bottom: 2.5rem;
+}
+
+.contact-icon {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  background: #F26522;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+  box-shadow: 0 0 25px rgba(242, 101, 34, 0.4);
+  border: 5px solid rgba(10, 10, 10, 0.6);
+}
+
+.contact-icon i {
+  font-size: 2.4rem;
+  color: #fff;
+}
+
+/* Form */
+.contact-form {
+  text-align: left;
+}
+
+.form-row .form-label {
+  color: #F26522;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.contact-input {
+  background: transparent;
+  border: 1.5px solid #F26522;
+  border-radius: 8px;
+  color: #fff;
+  padding: 0.75rem 1rem;
+}
+
+.contact-input::placeholder {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.contact-input:focus {
+  background: rgba(242, 101, 34, 0.08);
+  border-color: #ff8a3d;
+  box-shadow: 0 0 0 3px rgba(242, 101, 34, 0.2);
+  color: #fff;
+}
+
+.contact-textarea {
+  resize: vertical;
+  min-height: 140px;
+}
+
+/* Send button */
+.contact-send-btn {
+  background: #F26522;
+  color: #fff;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  padding: 0.85rem 1rem;
+  border-radius: 10px;
+  border: none;
+  transition: all 0.3s ease;
+}
+
+.go-back-btn {
+  background: #181b24;
+  color: #fff;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  padding: 0.85rem 1rem;
+  border-radius: 10px;
+  border: none;
+  transition: all 0.3s ease;
+
+}
+
+.contact-send-btn:hover {
+  background: #e05716;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(242, 101, 34, 0.35);
+  color: #fff;
+}
+
+/* Responsive */
+@media (max-width: 576px) {
+  .contact-card {
+    padding: 3rem 1.25rem 2rem;
+    border-radius: 16px;
+  }
+
+  .contact-icon {
+    width: 80px;
+    height: 80px;
+  }
+
+  .contact-icon i {
+    font-size: 2rem;
+  }
+
+  .contact-map-wrap {
+    height: 160px;
+  }
+}
+
+.contact-card {
+  background: transparent;
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+  border-radius: 20px;
+  border: 2px solid black;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  max-width: 750px;
+  /* <-- this is the key fix, caps overall card width */
+  margin: 0 auto;
+  /* centers it on the page */
+  padding: 2rem;
+  /* reduced from 3.5rem 2.5rem 2.5rem */
+  text-align: center;
+}
+
+.contact-visual {
+  flex: 1 1 220px;
+  /* map+icon side won't grow past ~220-280px */
+  max-width: 260px;
+}
+
+.contact-form {
+  flex: 1 1 280px;
+  /* form side gets a bit more room */
+  text-align: left;
+}
+
+
+.contact-heading-wrap {
+  margin-bottom: 1.5rem;
+  /* was likely mb-5 (~3rem) */
+}
+
+.contact-heading {
+  font-size: 2.5rem;
+  /* smaller than display-5 default */
+}
+
+.contact-card {
+  padding: 1.5rem;
+  /* tighter than 2rem */
+}
+
+/* FAQ Section Outer Theme */
+.faq-section {
+  background-color: #0d0d0d;
+}
+
+/* Accordion Item Card */
+.custom-accordion .accordion-item {
+  background-color: #1a1a1a;
+  border: 1px solid #2a2a2a;
+  transition: border-color 0.3s ease;
+}
+
+.custom-accordion .accordion-item:hover {
+  border-color: rgba(255, 153, 0, 0.4);
+}
+
+/* Button Styling */
+.custom-accordion .accordion-button {
+  background-color: #1a1a1a;
+  color: #ffffff;
+  box-shadow: none;
+  font-size: 1.05rem;
+  padding: 1.25rem 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Remove default Bootstrap arrow icon */
+.custom-accordion .accordion-button::after {
+  display: none !important;
+}
+
+/* Add Custom "+" Icon using ::before */
+.custom-accordion .accordion-button::before {
+  content: "+";
+  font-size: 1.5rem;
+  font-weight: 300;
+  color: #ff9900;
+  /* Accent orange */
+  order: 2;
+  /* Forces icon to the far right */
+  margin-left: auto;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+/* Active / Expanded Header State */
+.custom-accordion .accordion-button:not(.collapsed) {
+  background-color: #222222;
+  color: #ff9900;
+}
+
+/* Change Icon to "−" when Open */
+.custom-accordion .accordion-button:not(.collapsed)::before {
+  content: "−";
+  font-weight: 600;
+  color: #ff9900;
+}
+
+/* Answer Content Body Styling */
+.custom-accordion .accordion-body {
+  background-color: #161616;
+  color: #b0b0b0 !important;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  padding: 1.25rem 1.5rem;
+}
+
+.section-divider {
+  width: 100%;
+  height: 1px;
+  background-color: #555555;
+  /* solid mid-grey, visible on black */
+}
+
+/* Explore More Button Styling */
+.btn-explore-more {
+  background-color: transparent;
+  color: #ff9900;
+  /* Signature orange accent */
+  border: 2px solid #ffffff;
+  padding: 0.75rem 2rem;
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  border-radius: 50px;
+  /* Pill shape */
+  text-decoration: none;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 0 10px rgba(255, 153, 0, 0.1);
+}
+
+/* Hover & Focus State */
+.btn-explore-more:hover,
+.btn-explore-more:focus {
+  background-color: #F26522;
+  color: #0d0d0d;
+  /* Dark text on orange */
+  border-color: #F26522;
+  box-shadow: 0 0 20px rgba(255, 153, 0, 0.4);
+  transform: translateY(-2px);
+}
+
+/* Animated Arrow Icon Effect */
+.btn-explore-more i {
+  font-size: 1.1rem;
+  transition: transform 0.3s ease;
+}
+
+.btn-explore-more:hover i {
+  transform: translateX(5px);
+  /* Smoothly slides arrow to the right on hover */
+}
+
+/* Active State (When Clicked) */
+.btn-explore-more:active {
+  transform: translateY(0);
+  box-shadow: 0 0 10px rgba(255, 153, 0, 0.2);
+}
+
+.Go-back-btn {
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  background: transparent;
+  border: 1.5px solid #F26522;
+  color: #F26522;
+  padding: 0.4rem 0.9rem;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  z-index: 3;
+}
+
+.Go-back-btn:hover {
+  background: #F26522;
+  color: #fff;
+  transform: translateX(-3px);
+}
+
+.contact-us-btn {
+  background-color: #F26522;
+  color: #000000;
+  padding: 0.5rem 1.25rem;
+  border-radius: 50px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  height: 42px;
+  line-height: 1;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+}
+
+.contact-us-btn:visited {
+  color: #000000;
+}
+
+.contact-us-btn:hover {
+  background-color: #d95316;
+  color: #000000;
+  transform: translateY(-2px);
+}
+
+
+
+/* FOOTER */
+
+/* Color Palette Variables */
+:root {
+  --theme-orange: #f26522;
+  --theme-orange-hover: #d95316;
+  --dark-main: black;
+  --dark-sub: #0a0a0a;
+  --text-muted: #b0b0b0;
+  --border-dark: #222222;
+}
+
+/* Site Footer Base */
+.site-footer {
+  background-color: var(--dark-main);
+  color: #ffffff;
+  padding-top: 60px;
+  font-family: inherit;
+}
+
+.site-footer .text-orange {
+  color: var(--theme-orange) !important;
+}
+
+/* Logo Styling */
+.footer-brand .logo {
+  font-weight: 800;
+  font-size: 1.6rem;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.footer-brand p {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+/* Headings */
+.footer-heading {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 20px;
+  position: relative;
+}
+
+.footer-heading::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 30px;
+  height: 3px;
+  background-color: var(--theme-orange);
+  border-radius: 2px;
+}
+
+/* Footer Link Lists */
+.footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links li {
+  margin-bottom: 10px;
+}
+
+.footer-links a {
+  color: var(--text-muted);
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: all 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: var(--theme-orange);
+  padding-left: 5px;
+}
+
+/* Contact Details */
+.footer-contact li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.footer-contact i {
+  color: var(--theme-orange);
+  margin-top: 3px;
+}
+
+/* Social Media Buttons */
+.footer-social {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.footer-social a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  background-color: var(--border-dark);
+  color: #ffffff;
+  border-radius: 50%;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.footer-social a:hover {
+  background-color: var(--theme-orange);
+  transform: translateY(-3px);
+}
+
+/* Newsletter Form */
+.footer-newsletter p {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+.newsletter-form {
+  display: flex;
+  gap: 6px;
+}
+
+.newsletter-form input {
+  background-color: var(--border-dark);
+  border: 1px solid #333333;
+  color: #ffffff;
+  padding: 8px 12px;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  width: 100%;
+  outline: none;
+}
+
+.newsletter-form input:focus {
+  border-color: var(--theme-orange);
+}
+
+.newsletter-form button {
+  background-color: var(--theme-orange);
+  color: #ffffff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  font-weight: 600;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.newsletter-form button:hover {
+  background-color: var(--theme-orange-hover);
+}
+
+/* Divider & Bottom Bar */
+.footer-divider {
+  border-color: var(--border-dark);
+  margin: 40px 0 0 0;
+  opacity: 1;
+}
+
+.footer-bottom {
+  background-color: var(--dark-sub);
+  padding: 20px 0;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.footer-bottom-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: inline-flex;
+  gap: 15px;
+}
+
+.footer-bottom-links a {
+  color: var(--text-muted);
+  text-decoration: none;
+}
+
+.footer-bottom-links a:hover {
+  color: var(--theme-orange);
+}
+
+/* Floating Back To Top Button */
+.back-to-top {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  width: 42px;
+  height: 42px;
+  background-color: var(--theme-orange);
+  color: #ffffff;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease, background-color 0.3s ease;
+  z-index: 999;
+}
+
+.back-to-top:hover {
+  background-color: var(--theme-orange-hover);
+  transform: translateY(-3px);
+}
+/* Logo Link Wrapper */
+.footer-brand .logo {
+  display: inline-block;
+  text-decoration: none;
+  line-height: 1;
+}
+
+/* Footer Logo Image Styling */
+.footer-brand .logo img {
+  max-width: 180px;      /* Restricts the logo width so it doesn't overflow */
+  max-height: 50px;      /* Keeps the vertical height balanced with the navbar */
+  width: auto;           /* Maintains correct aspect ratio */
+  height: auto;          /* Maintains correct aspect ratio */
+  object-fit: contain;   /* Ensures no stretching or distortion */
+  display: block;        /* Removes inline bottom space */
+}
+/* ============================================================
+   AWARDS SHOWCASE SECTION - STYLING
+   ============================================================ */
+
+.awards-showcase-section {
+    background-color: #0d0d0d;
+    position: relative;
+    overflow: hidden;
+    background-image: 
+        radial-gradient(circle at 80% 20%, rgba(255, 153, 0, 0.05) 0%, transparent 40%),
+        radial-gradient(circle at 20% 80%, rgba(255, 153, 0, 0.05) 0%, transparent 40%);
+}
+
+/* ============================================================
+   SECTION HEADER
+   ============================================================ */
+
+.badge-section {
+    display: inline-block;
+    background-color: #ff9900;
+    color: #000;
+    padding: 0.5rem 1.2rem;
+    border-radius: 25px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin-bottom: 1.5rem;
+}
+
+.section-title {
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: #ffffff;
+    margin-bottom: 1rem;
+    letter-spacing: -0.5px;
+}
+
+.section-subtitle {
+    font-size: 1rem;
+    color: #b0b0b0;
+    max-width: 600px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+/* ============================================================
+   AWARD VIDEO CARD
+   ============================================================ */
+
+.award-video-card {
+    background: linear-gradient(135deg, #1a1a1a 0%, #0f0f0f 100%);
+    border-radius: 1rem;
+    overflow: hidden;
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.award-video-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 40px rgba(255, 153, 0, 0.2);
+}
+
+
+/* ============================================================
+   VIDEO FRAME
+   ============================================================ */
+
+.video-frame {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border: 2px solid #ff9900;
+    background-color: #000;
+    overflow: hidden;
+    border-radius: 0.75rem 0.75rem 0 0;
+    transition: box-shadow 0.35s ease;
+}
+
+.award-video-card:hover .video-frame {
+    box-shadow: inset 0 0 20px rgba(255, 153, 0, 0.15);
+}
+
+.award-video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    background-color: #000;
+}
+
+
+/* ============================================================
+   AWARD INFO SECTION
+   ============================================================ */
+
+.award-info {
+    padding: 2rem 1.5rem;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.award-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 0.75rem;
+    letter-spacing: -0.3px;
+}
+
+.award-description {
+    font-size: 0.95rem;
+    color: #b0b0b0;
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+    flex-grow: 1;
+}
+
+/* ============================================================
+   AWARD BADGE
+   ============================================================ */
+
+.award-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
+    background: rgba(255, 153, 0, 0.12);
+    border: 1px solid rgba(255, 153, 0, 0.25);
+    padding: 0.75rem 1rem;
+    border-radius: 8px;
+    width: fit-content;
+    transition: all 0.3s ease;
+}
+
+.award-badge:hover {
+    background: rgba(255, 153, 0, 0.2);
+    border-color: rgba(255, 153, 0, 0.4);
+}
+
+.award-badge i {
+    color: #F26522;
+    font-size: 1rem;
+}
+
+.award-badge span {
+    color: #F26522;
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+/* ============================================================
+   RESPONSIVE DESIGN
+   ============================================================ */
+
+/* Tablets */
+@media (max-width: 991px) {
+    .section-title {
+        font-size: 2rem;
+    }
+
+    .award-title {
+        font-size: 1.35rem;
+    }
+
+    .award-info {
+        padding: 1.75rem 1.25rem;
+    }
+}
+
+/* Mobile Devices */
+@media (max-width: 768px) {
+    .awards-showcase-section {
+        padding: 3rem 0 !important;
+    }
+
+    .section-title {
+        font-size: 1.75rem;
+        margin-bottom: 0.75rem;
+    }
+
+    .section-subtitle {
+        font-size: 0.9rem;
+    }
+
+    .badge-section {
+        font-size: 0.7rem;
+        padding: 0.4rem 1rem;
+    }
+
+    .award-video-card {
+        border-radius: 0.75rem;
+        box-shadow: 0 2px 15px rgba(0, 0, 0, 0.4);
+    }
+
+    .video-frame {
+        aspect-ratio: 16 / 9;
+        border-radius: 0.75rem;
+    }
+
+    .award-title {
+        font-size: 1.2rem;
+    }
+
+    .award-description {
+        font-size: 0.9rem;
+        margin-bottom: 1rem;
+    }
+
+    .award-info {
+        padding: 1.5rem 1rem;
+    }
+
+    .award-badge {
+        padding: 0.6rem 0.8rem;
+    }
+
+    .award-badge span {
+        font-size: 0.8rem;
+    }
+}
+
+/* Small Mobile Devices */
+@media (max-width: 480px) {
+    .section-title {
+        font-size: 1.5rem;
+    }
+
+    .section-subtitle {
+        font-size: 0.85rem;
+    }
+
+    .award-title {
+        font-size: 1.1rem;
+    }
+
+    .award-description {
+        font-size: 0.85rem;
+    }
+
+    .award-info {
+        padding: 1.25rem 1rem;
+    }
+
+    .video-frame {
+        aspect-ratio: 16 / 9;
+        border: 1.5px solid #F26522;
+    }
+}
+
+.ribbon-stage {
+  position: relative;
+  width: 100%;
+  height: 10rem;
+  background: black;
+  
+}
+
+.ribbon-wrap {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 100%;
+  overflow: hidden;
+  background: #ffffff;
+  padding: 14px 0;
+  border-top: 0.5rem solid #f26522;
+  border-bottom: 0.5rem solid #f26522;
+  box-shadow: 0 0 12px #fffbd540;
+}
+
+.ribbon-one {
+
+  transform: translate(-50%, -50%) rotate(-4deg);
+}
+
+.ribbon-two {
+
+  transform: translate(-50%, -50%) rotate(4deg);
+}
+
+.ribbon-track {
+  display: flex;
+  width: max-content;
+}
+
+.ribbon-track-one {
+  animation: scroll-left 10s linear infinite;
+}
+
+.ribbon-track-two {
+  animation: scroll-right 10s linear infinite;
+}
+
+.ribbon-text {
+  color: #F26522;
+  font-size: 20px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  white-space: nowrap;
+  padding-right: 8px;
+}
+
+@keyframes scroll-left {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes scroll-right {
+  from {
+    transform: translateX(-60%);
+  }
+
+  to {
+    transform: translateX(0);
+  }
+}
+
+@media (min-width: 768px) {
+  .award-video-card{
+    width: 80%;
+    margin-left: 4rem;
+  }
+}

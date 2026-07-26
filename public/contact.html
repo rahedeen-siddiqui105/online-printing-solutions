@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Section</title>
+    <!-- CSS FILE -->
+    <link rel="stylesheet" href="style.css">
+    <!-- BOOTSTRAP FILE -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Andika:ital,wght@0,400;0,700;1,400;1,700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap"
+        rel="stylesheet">
+    <!-- FONT AWESOME CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css"
+        integrity="sha512-ApSLB1Pd3/bZN8fWB/RG9YhN/7bd9Hkf3AGaE2mPfebjrxagjuBtx2GcgdqIlJkUzwylBo61r9Xa9NmgBI0swA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <!-- FAVICON -->
+    <link rel="shortcut icon" href="./images/favicon2.png" sizes="32x32"  type="image/x-icon">
+    <link rel="shortcut icon" href="./images/favicon2.png" type="image/x-icon">
+    <link rel="shortcut icon" href="./images/favicon2.png" sizes="192x192"  type="image/x-icon">
+    <link rel="shortcut icon" href="./images/favicon2.png" sizes="180x180" type="image/x-icon">
+
+    <!-- CONTACT PAGE CSS -->
+    <link rel="stylesheet" href="./css/contact.css">
+
+<style>
+    .go-back-link{
+        text-decoration-line: none;
+         color: white;
+    }
+</style>
+
+
+</head>
+
+<body>
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section text-light">
+
+        <!-- Background image + dark overlay -->
+        <div class="contact-bg"></div>
+        <div class="contact-overlay"></div>
+
+        <div class="container position-relative py-5">
+            <!-- Card -->
+            <div class="row justify-content-center">
+                <div class="col-12 col-md-8 col-lg-7">
+
+                    <!-- Heading -->
+                    <div class="text-center mb-5 contact-heading-wrap">
+                        <h2 class="display-5 fw-normal contact-heading">Contact</h2>
+                        <span class="heading-underline"></span>
+                    </div>
+
+                    <div class="contact-card position-relative">
+
+                        <!-- Map embed, sits above the envelope icon -->
+
+                        <div class="contact-visual">
+                            <div class="contact-map-wrap">
+                                <iframe class="contact-map"
+                                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3617.1051023227246!2d66.97602048885496!3d24.9625385!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3eb36b1366e8d8ef%3A0xe995e46a4431bd56!2sTalib%20Online%20Services%20%26%20Printing%20Solutions!5e0!3m2!1sen!2s!4v1784758170050!5m2!1sen!2s"
+                                    title="Business Location Map" allowfullscreen="" loading="lazy">
+                                </iframe>
+                            </div>
+                            <!-- Envelope icon -->
+                            <div class="contact-icon-wrap">
+                                <div class="contact-icon">
+                                    <i class="fa-solid fa-envelope"></i>
+                                </div>
+                            </div>
+                            <div class="go-back-btn" onclick="changePage()">
+                                <a   class="go-back-link">Go Back</a>
+                            </div>
+                        </div>
+
+
+
+                        <!-- Form -->
+                        <form id="contactForm" class="contact-form" autocomplete="on">
+
+                            <div class="mb-4 form-row">
+                                <label for="contactName" class="form-label">Name</label>
+                                <input type="text" id="contactName" name="name" class="form-control contact-input"
+                                    placeholder="Enter your name" autocomplete="name" required>
+                            </div>
+
+                            <div class="mb-4 form-row">
+                                <label for="contactEmail" class="form-label">Email</label>
+                                <input type="email" id="contactEmail" name="email" class="form-control contact-input"
+                                    placeholder="Enter your email" autocomplete="email" required>
+                            </div>
+
+                            <div class="mb-4 form-row">
+                                <label for="contactMessage" class="form-label">Message</label>
+                                <textarea id="contactMessage" name="message"
+                                    class="form-control contact-input contact-textarea" rows="6"
+                                    placeholder="Write your message" autocomplete="off" required></textarea>
+                            </div>
+
+                            <button type="submit" class="contact-send-btn w-100">
+                                Send
+                            </button>
+
+                        </form>
+
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.15.0/ScrollTrigger.min.js"
+   referrerpolicy="no-referrer"></script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.15.0/gsap.min.js"
+        integrity="sha512-oJ8QbaQThQoJZ7oEv+29jfPM6CcP+zUxh3PKJs1vyOhx0UraUrE7PQgeItu3dOuCJyrzWpoYMsVjkkPEBzbUqw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="animation.js"></script>
+
+    <script src="app.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      ></script>
+</body>
+
+</html>

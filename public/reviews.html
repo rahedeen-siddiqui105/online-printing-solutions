@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Client Reviews | Online Printing Solutions</title>
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+    <!-- FAVICON -->
+    <link rel="shortcut icon" href="./images/favicon2.png" sizes="32x32"  type="image/x-icon">
+    <link rel="shortcut icon" href="./images/favicon2.png" type="image/x-icon">
+    <link rel="shortcut icon" href="./images/favicon2.png" sizes="192x192"  type="image/x-icon">
+    <link rel="shortcut icon" href="./images/favicon2.png" sizes="180x180" type="image/x-icon">
+
+</head>
+
+<body class="bg-black text-light">
+
+  <!-- NAVBAR (Same navbar as index.html) -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-black border-bottom border-secondary py-3">
+    <div class="container">
+      <img src="./images/logo.online.png" class="navbar-brand" id="nav_logo" s alt="Logo.png">
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" title="Toggle navigation" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-menu navbar-nav ms-auto gap-3">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#aboutus">About Us</a></li>
+          <li class="nav-item"><a class="nav-link active" href="reviews.html">Reviews</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- REVIEWS HERO BANNER -->
+  <header class="py-5 text-center position-relative">
+    <div class="container py-4">
+      <span class="badge px-3 py-2 rounded-pill mb-3 badge-rating">
+        ★ 5.0 Rated Printing Service
+      </span>
+      <h1 class="display-4 fw-bold text-white mb-3">Customer Reviews & Feedback</h1>
+      <p class="lead text-white-50 mx-auto review-lead">
+        See what local businesses and clients have to say about our printing quality, speed, and customer care.
+      </p>
+
+      <!-- Action Button to Open Review Form -->
+      <button class="btn contact-btn mt-3" data-bs-toggle="modal" data-bs-target="#addReviewModal">
+        + Write a Review
+      </button>
+    </div>
+  </header>
+
+  <!-- REVIEWS GRID SECTION -->
+  <main class="py-5 bg-black">
+    <div class="container">
+
+      <!-- Filter Buttons -->
+      <div class="d-flex flex-wrap justify-content-center gap-2 mb-5">
+        <button class="btn btn-sm btn-outline-light active">All Reviews</button>
+        <button class="btn btn-sm btn-outline-secondary text-light">Panaflex & Banners</button>
+        <button class="btn btn-sm btn-outline-secondary text-light">Corporate Stationery</button>
+        <button class="btn btn-sm btn-outline-secondary text-light">Custom Printing</button>
+      </div>
+
+      <!-- Grid -->
+      <!-- Reviews Grid (12 Cards) -->
+      <div class="row g-4">
+
+        <!-- Review 1 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="review-card p-4 rounded-4 h-100 d-flex flex-column justify-content-between">
+            <div>
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <span class="stars">★★★★★</span>
+                <small class="text-white-50">2 days ago</small>
+              </div>
+              <p class="review-text mb-4">
+                "The awards came out incredibly vibrant! The print quality exceeded our expectations, and the packaging
+                was awesome!"
+              </p>
+            </div>
+            <div class="client-info d-flex align-items-center gap-3 pt-3 border-top border-secondary">
+              <div class="client-avatar">SY</div>
+              <div>
+                <h6 class="mb-0 text-white fw-bold">Sir Yasir</h6>
+                <small class="text-white-50">Owner - The House of Knowledge</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 2 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="review-card p-4 rounded-4 h-100 d-flex flex-column justify-content-between">
+            <div>
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <span class="stars">★★★★★</span>
+                <small class="text-white-50">5 days ago</small>
+              </div>
+              <p class="review-text mb-4">
+                "Outstanding service for our corporate awards and customized stationery. High precision, zero errors,
+                and a very professional team."
+              </p>
+            </div>
+            <div class="client-info d-flex align-items-center gap-3 pt-3 border-top border-secondary">
+              <div class="client-avatar">SN</div>
+              <div>
+                <h6 class="mb-0 text-white fw-bold">Sir Naqash</h6>
+                <small class="text-white-50">Event Manager - The Horizon Academy</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 3 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="review-card p-4 rounded-4 h-100 d-flex flex-column justify-content-between">
+            <div>
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <span class="stars">★★★★★</span>
+                <small class="text-white-50">1 week ago</small>
+              </div>
+              <p class="review-text mb-4">
+                "Best print partner in town! They provided me excellent gift cards, their attention to detail and color
+                accuracy is unmatched."
+              </p>
+            </div>
+            <div class="client-info d-flex align-items-center gap-3 pt-3 border-top border-secondary">
+              <div class="client-avatar">RS</div>
+              <div>
+                <h6 class="mb-0 text-white fw-bold">Rahedeen Siddiqui</h6>
+                <small class="text-white-50">Organizer - DIL College</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 4 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="review-card p-4 rounded-4 h-100 d-flex flex-column justify-content-between">
+            <div>
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <span class="stars">★★★★★</span>
+                <small class="text-white-50">1 week ago</small>
+              </div>
+              <p class="review-text mb-4">
+                "They prepared packing boxes for my brand ZEL. Highly recommended!"
+              </p>
+            </div>
+            <div class="client-info d-flex align-items-center gap-3 pt-3 border-top border-secondary">
+              <div class="client-avatar">HS</div>
+              <div>
+                <h6 class="mb-0 text-white fw-bold">Hifza Sheikh</h6>
+                <small class="text-white-50">Owner - ZEL</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 5 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="review-card p-4 rounded-4 h-100 d-flex flex-column justify-content-between">
+            <div>
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <span class="stars">★★★★★</span>
+                <small class="text-white-50">2 weeks ago</small>
+              </div>
+              <p class="review-text mb-4">
+                "Ordered customized acrylic shields for our school event. The crispness of the logos printed was 10/10."
+              </p>
+            </div>
+            <div class="client-info d-flex align-items-center gap-3 pt-3 border-top border-secondary">
+              <div class="client-avatar">SW</div>
+              <div>
+                <h6 class="mb-0 text-white fw-bold">Sir Waseem</h6>
+                <small class="text-white-50">Owner - Lead Academy</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 6 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="review-card p-4 rounded-4 h-100 d-flex flex-column justify-content-between">
+            <div>
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <span class="stars">★★★★★</span>
+                <small class="text-white-50">2 weeks ago</small>
+              </div>
+              <p class="review-text mb-4">
+                "Exceptionally well service. Highly recommended!"
+              </p>
+            </div>
+            <div class="client-info d-flex align-items-center gap-3 pt-3 border-top border-secondary">
+              <div class="client-avatar">SM</div>
+              <div>
+                <h6 class="mb-0 text-white fw-bold">Sir Shahzad Munawwar</h6>
+                <small class="text-white-50">Owner - Dehli Collegiate</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 7 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="review-card p-4 rounded-4 h-100 d-flex flex-column justify-content-between">
+            <div>
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <span class="stars">★★★★★</span>
+                <small class="text-white-50">3 weeks ago</small>
+              </div>
+              <p class="review-text mb-4">
+                "Got our school annual certificates and awards get done by them, they are 10/10."
+              </p>
+            </div>
+            <div class="client-info d-flex align-items-center gap-3 pt-3 border-top border-secondary">
+              <div class="client-avatar">DI</div>
+              <div>
+                <h6 class="mb-0 text-white fw-bold">Sir Nasim Zulfiqar</h6>
+                <small class="text-white-50">Owner - Dua-e-ilm</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 8 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="review-card p-4 rounded-4 h-100 d-flex flex-column justify-content-between">
+            <div>
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <span class="stars">★★★★★</span>
+                <small class="text-white-50">3 weeks ago</small>
+              </div>
+              <p class="review-text mb-4">
+                "They got done my nikkah certificate really well, highly recommended!"
+              </p>
+            </div>
+            <div class="client-info d-flex align-items-center gap-3 pt-3 border-top border-secondary">
+              <div class="client-avatar">AK</div>
+              <div>
+                <h6 class="mb-0 text-white fw-bold">Ayesha Kanwal</h6>
+                <small class="text-white-50">Happy Client</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 9 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="review-card p-4 rounded-4 h-100 d-flex flex-column justify-content-between">
+            <div>
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <span class="stars">★★★★★</span>
+                <small class="text-white-50">1 month ago</small>
+              </div>
+              <p class="review-text mb-4">
+                "They made customized pens and keychains for us, 100% recommended ofr those looking for best service"
+              </p>
+            </div>
+            <div class="client-info d-flex align-items-center gap-3 pt-3 border-top border-secondary">
+              <div class="client-avatar">SM</div>
+              <div>
+                <h6 class="mb-0 text-white fw-bold">Sir Mudassir</h6>
+                <small class="text-white-50"> NED UET</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 10 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="review-card p-4 rounded-4 h-100 d-flex flex-column justify-content-between">
+            <div>
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <span class="stars">★★★★★</span>
+                <small class="text-white-50">1 month ago</small>
+              </div>
+              <p class="review-text mb-4">
+                "Printed custom cash memo and bill books for our shop. Recommended service!"
+              </p>
+            </div>
+            <div class="client-info d-flex align-items-center gap-3 pt-3 border-top border-secondary">
+              <div class="client-avatar">S</div>
+              <div>
+                <h6 class="mb-0 text-white fw-bold">Mr. Sajid</h6>
+                <small class="text-white-50">Wood Work Specialist</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 11 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="review-card p-4 rounded-4 h-100 d-flex flex-column justify-content-between">
+            <div>
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <span class="stars">★★★★★</span>
+                <small class="text-white-50">1 month ago</small>
+              </div>
+              <p class="review-text mb-4">
+                "I designed customized shirts on independence day from Online Soluions, well quality."
+              </p>
+            </div>
+            <div class="client-info d-flex align-items-center gap-3 pt-3 border-top border-secondary">
+              <div class="client-avatar">SK</div>
+              <div>
+                <h6 class="mb-0 text-white fw-bold">Sana Khan</h6>
+                <small class="text-white-50">Happy Client</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 12 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="review-card p-4 rounded-4 h-100 d-flex flex-column justify-content-between">
+            <div>
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <span class="stars">★★★★★</span>
+                <small class="text-white-50">2 months ago</small>
+              </div>
+              <p class="review-text mb-4">
+                "We printed 50 notes from them for our students. Outstanding printing quality."
+              </p>
+            </div>
+            <div class="client-info d-flex align-items-center gap-3 pt-3 border-top border-secondary">
+              <div class="client-avatar">SA</div>
+              <div>
+                <h6 class="mb-0 text-white fw-bold">Sir Ehsan</h6>
+                <small class="text-white-50">The Masters Coaching Center</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+      <!-- Navigation back home -->
+      <div class="text-center mt-5">
+        <a href="index.html" class="btn btn-outline-light px-4 py-2 rounded-3">← Back to Main Page</a>
+      </div>
+
+    </div>
+  </main>
+
+ <!-- WRITE A REVIEW MODAL -->
+  <div class="modal fade" id="addReviewModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content bg-black text-light border border-secondary">
+        <div class="modal-header border-secondary">
+          <h5 class="modal-title fw-bold">Leave a Review</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <form>
+            <div class="mb-3">
+              <label for="reviewName" class="form-label">Your Name</label>
+              <input 
+                type="text" 
+                id="reviewName"
+                name="reviewName"
+                class="form-control bg-dark text-light border-secondary"
+                placeholder="e.g. Rahul Sharma" 
+                autocomplete="name"
+                required>
+            </div>
+            <div class="mb-3">
+              <label for="reviewRating" class="form-label">Rating</label>
+              <select 
+                id="reviewRating"
+                name="reviewRating"
+                class="form-select bg-dark text-light border-secondary"
+                autocomplete="off"
+                required>
+                <option value="5">★★★★★ (5 Stars)</option>
+                <option value="4">★★★★☆ (4 Stars)</option>
+                <option value="3">★★★☆☆ (3 Stars)</option>
+              </select>
+            </div>
+            <div class="mb-3">
+              <label for="reviewText" class="form-label">Your Review</label>
+              <textarea 
+                id="reviewText"
+                name="reviewText"
+                class="form-control bg-dark text-light border-secondary" 
+                rows="4"
+                placeholder="Share your experience with our printing services..." 
+                autocomplete="off"
+                required></textarea>
+            </div>
+            <button type="submit" class="btn contact-btn w-100">Submit Review</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.15.0/gsap.min.js" referrerpolicy="no-referrer"></script>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.15.0/ScrollTrigger.min.js"
+    referrerpolicy="no-referrer"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script src="app.js"></script>
+</body>
+
+  <script src="animation.js"></script>
+</body>
+
+</html>
